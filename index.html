@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Educational Journey – Gabby Latip</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI', sans-serif;
+    background:linear-gradient(to right,#e6f2ff,#f0f8ff);
+    color:#333;
+}
+
+header{
+    background:linear-gradient(to right,#0077b6,#023e8a);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+nav{
+    background:white;
+    text-align:center;
+    padding:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    text-decoration:none;
+    color:#023e8a;
+    font-weight:bold;
+    margin:0 20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#0077b6;
+}
+
+section{
+    padding:50px 10%;
+    margin:40px auto;
+    max-width:900px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    animation:fadeIn 1s ease-in-out;
+}
+
+h2{
+    color:#023e8a;
+    margin-bottom:15px;
+}
+
+h3{
+    margin-top:25px;
+    color:#444;
+}
+
+.profile{
+    display:block;
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    margin:20px auto;
+    object-fit:cover;
+    border:5px solid #0077b6;
+}
+
+/* Achievement Card */
+.achievements{
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.award{
+    background:linear-gradient(to right,#0077b6,#023e8a);
+    color:white;
+    padding:25px;
+    border-radius:15px;
+    font-weight:bold;
+    font-size:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.award:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#023e8a;
+    color:white;
+    margin-top:40px;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+@media(max-width:768px){
+    section{
+        padding:30px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Educational Journey 💙</h1>
+    <p>From My First School Year Until Today</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#journey">Educational Journey</a>
+</nav>
+
+<section id="home">
+    <h2>Home</h2>
+    <p>Welcome to my webpage! This site tells the story of my growth in school — the experiences that shaped me, the challenges I overcame, and the success I achieved through determination and effort.</p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <img src="p.png" alt="My Photo" class="profile">
+
+    <p>Hello! My name is Gabby Latip. I am a motivated and responsible student who believes that education is the foundation of a bright future. I enjoy learning new things and challenging myself to improve every day.</p>
+</section>
+
+<section id="journey">
+    <h2>My Educational Journey</h2>
+
+    <h3>My Experiences</h3>
+    <p>Throughout my school years, I discovered my strengths and improved my skills. I participated in classroom activities, group projects, and school programs that helped build my confidence and teamwork abilities.</p>
+
+    <h3>Challenges I Faced</h3>
+    <p>There were times when lessons were difficult and responsibilities felt overwhelming. However, I stayed focused, managed my time wisely, and remained determined to achieve my goals.</p>
+
+    <h3>Achievement I Am Proud Of</h3>
+
+    <div class="achievements">
+        <div class="award">🏅 Top 2 Honor in Grade 6</div>
+    </div>
+
+    <h3>Lessons I Learned</h3>
+    <p>I learned that success requires discipline, consistency, and perseverance. Every obstacle became an opportunity for growth, and every effort brought me closer to my dreams.</p>
+</section>
+
+<footer>
+    © 2026 Gabby Latip | Final Performance Task
+</footer>
+
+</body>
+</html>
